@@ -7,3 +7,4 @@ Prise en main de GitHub :
 
 Prise en main du modèle de CV :
 * [Ajouter votre photo](Ajouter-votre-photo)
+* [Ajouter/Modifier/Retirer des sections](Ajouter-modifier-retirer-des-sections)
