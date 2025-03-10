@@ -1,6 +1,7 @@
 Ce wiki vous accompagne dans les modifications que vous souhaitez faire sur votre CV.
 
 Prise en main de GitHub :
+* [Créer un fichier](Créer-un-fichier)
 * [Modifier un fichier](Modifier-un-fichier)
 * [Ajouter un fichier](Ajouter-un-fichier)
 
