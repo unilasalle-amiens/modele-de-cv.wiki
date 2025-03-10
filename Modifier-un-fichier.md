@@ -1,4 +1,4 @@
-1. Cliquez sur le fichier dans la liste des fichiers que vous souhaitez modifier : 
+1. Cliquez sur le fichier que vous souhaitez modifier parmi [la liste des fichiers](../tree/main/)  : 
 <img width="1290" alt="Capture d’écran 2025-03-10 à 12 00 28" src="https://github.com/user-attachments/assets/53bb6c5b-87c1-4dda-943b-6e64c8080202" />
 
 2. Cliquez sur le bouton _edit this file_ pour utiliser l'éditeur de fichier : 
