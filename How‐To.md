@@ -1,1 +1,0 @@
-Ce wiki a vocation à décrire l'ensemble des modifications que vous pouvez faire sur votre CV.
