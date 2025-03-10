@@ -1,1 +1,3 @@
-How-to et référence utile :
+Ce wiki a vocation à vous accompagner dans les modifications que vous souhaitez faire sur votre CV.
+
+[Ajouter un fichier au GitHub depuis l'interface](add-apage)
