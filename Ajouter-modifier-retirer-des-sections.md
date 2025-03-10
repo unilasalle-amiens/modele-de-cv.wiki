@@ -12,4 +12,4 @@ Pour ajouter une nouvelle section, suivez les étapes suivantes :
   link: /nouvelle_page/
 ```
 
-2. * [Créez le fichier](Créer-un-fichier) correspondant au nom du lien, par exemple ici _nouvelle_page.md_.
+2. [Créez le fichier](Créer-un-fichier) correspondant au nom du lien, par exemple ici _nouvelle_page.md_.
