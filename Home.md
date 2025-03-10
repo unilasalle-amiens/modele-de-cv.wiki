@@ -11,4 +11,4 @@ Ce wiki vous accompagne dans les modifications que vous souhaitez faire sur votr
    * [Changer le nom du CV](Changer-le-nom-du-CV)
 
 * Prise en main du thème Bulma :
-* [Changer la couleur du thème et des liens](Changer-la-couleur-du-theme-et-des-liens)
+   * [Changer la couleur du thème et des liens](Changer-la-couleur-du-theme-et-des-liens)
