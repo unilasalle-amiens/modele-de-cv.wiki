@@ -8,4 +8,7 @@ Ce wiki vous accompagne dans les modifications que vous souhaitez faire sur votr
 * Prise en main du modèle de CV :
    * [Ajouter votre photo](Ajouter-votre-photo)
    * [Ajouter/Modifier/Retirer des sections](Ajouter-modifier-retirer-des-sections)
-   * [Changer-le-nom-du-CV](Changer-le-nom-du-CV)
+   * [Changer le nom du CV](Changer-le-nom-du-CV)
+
+* Prise en main du thème Bulma :
+* [Changer la couleur du thème et des liens](Changer-la-couleur-du-theme-et-des-liens)
