@@ -1,1 +1,1 @@
-* [Ajoutez votre photo](ajoutez-un-fichier) dans le répertoire [assets/imgs](tree/main/assets/imgs).
+* [Ajoutez votre photo](ajoutez-un-fichier) dans le répertoire [assets/imgs](../tree/main/assets/imgs).
