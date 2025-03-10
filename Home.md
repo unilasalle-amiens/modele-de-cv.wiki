@@ -6,6 +6,7 @@ Ce wiki vous accompagne dans les modifications que vous souhaitez faire sur votr
    * [Ajouter un fichier](Ajouter-un-fichier)
 
 * Prise en main du modèle de CV :
+   * [Créer votre CV](Créer-votre-CV)
    * [Ajouter votre photo](Ajouter-votre-photo)
    * [Ajouter/Modifier/Retirer des sections](Ajouter-modifier-retirer-des-sections)
    * [Changer le nom du CV](Changer-le-nom-du-CV)
