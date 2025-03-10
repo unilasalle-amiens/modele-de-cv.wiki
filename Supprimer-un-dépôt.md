@@ -1,4 +1,4 @@
-A tout moment, vous pouvez supprimez votre dépôt en vous rendant dans la catégorie _général_ du _settings_ de votre dépot : 
+A tout moment, vous pouvez supprimer votre dépôt en vous rendant dans la catégorie _général_ du _settings_ de votre dépot : 
 ![Capture d’écran 2025-03-10 à 18 35 23](https://github.com/user-attachments/assets/2698913a-9dde-4550-bace-68615fdefdb3)
 
 Rendez-vous en bas de la page jusqu'à la section _Delete this repository_ et cliquez sur le bouton _Delete this repository_:
