@@ -9,3 +9,5 @@
 * _owner_ : il doit correspondre à votre _pseudo_/_pseudo_.github.io
 
 Le dépot doit être sur "public" pour un accès extérieur
+
+# 2. Changer les settings de votre projet du modèle de CV
