@@ -1,5 +1,6 @@
 1. Depuis l'interface général de votre dépôt, cliquez sur _add file_ puis _upload_:
-![Capture d’écran 2025-03-10 à 11 25 01](https://github.com/user-attachments/assets/16cf61dc-9679-4ee1-b915-71a3acd27372)
+![Capture d'écran 10 03 2025 à 12 19 09 PM  1](https://github.com/user-attachments/assets/65b03362-d253-4d94-9611-4da11ea47a5a)
+
 
 2. Glissez-déposez votre/vos fichier(s) sur l'interface suivante, insérez un commentaire dans la section _commit changes_ puis cliquez sur le bouton "commit changes" : 
 ![Capture d’écran 2025-03-10 à 11 36 25](https://github.com/user-attachments/assets/e22ee2bd-284e-47d1-9195-4aa2d5b66bf1)
