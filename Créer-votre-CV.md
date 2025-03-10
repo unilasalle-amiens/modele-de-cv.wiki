@@ -10,4 +10,7 @@
 
 Le dépot doit être sur "public" pour un accès extérieur
 
-# 2. Changer les settings de votre projet du modèle de CV
+# 2. Changer les paramètres de votre projet du modèle de CV
+Pour activer la compilation et le déploiement automatique de votre portfolio, rendez-vous dans l'option _Pages_ des paramètres de votre dépot, et sélectionnez l'option _GitHub Actions_ :
+
+<img width="1383" alt="Capture d’écran 2025-03-10 à 17 25 23" src="https://github.com/user-attachments/assets/46795b08-e999-48ec-97aa-9076ae39c91e" />
