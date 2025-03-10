@@ -4,6 +4,7 @@ Ce wiki vous accompagne dans les modifications que vous souhaitez faire sur votr
    * [Créer un fichier](Créer-un-fichier)
    * [Modifier un fichier](Modifier-un-fichier)
    * [Ajouter un fichier](Ajouter-un-fichier)
+   * [Supprimez un dépôt](Supprimer-un-dépôt)
 
 * Prise en main du modèle de CV :
    * [Créer votre CV](Créer-votre-CV)
