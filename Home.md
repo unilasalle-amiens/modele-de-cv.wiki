@@ -10,7 +10,6 @@ Ce wiki vous accompagne dans les modifications que vous souhaitez faire sur votr
    * [Créer votre CV](Créer-votre-CV)
    * [Ajouter votre photo](Ajouter-votre-photo)
    * [Modifier votre parcours](Modifier-votre-parcours)
-   * [Ajouter/Modifier/Retirer des sections](Ajouter-modifier-retirer-des-sections)
    * [Changer le nom et le logo du CV](Changer-le-nom-du-CV)
    * [Changer le pdf du CV](Changer-le-pdf-du-CV)
 
@@ -19,3 +18,4 @@ Ce wiki vous accompagne dans les modifications que vous souhaitez faire sur votr
 
 * Prise en main du thème Bulma :
    * [Changer la couleur du thème et des liens](Changer-la-couleur-du-thème-et-des-liens)
+   * [Ajouter/Modifier/Retirer des sections](Ajouter-modifier-retirer-des-sections)
