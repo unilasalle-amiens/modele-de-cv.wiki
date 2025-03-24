@@ -12,6 +12,7 @@ Ce wiki vous accompagne dans les modifications que vous souhaitez faire sur votr
    * [Modifier votre parcours](Modifier-votre-parcours)
    * [Ajouter/Modifier/Retirer des sections](Ajouter-modifier-retirer-des-sections)
    * [Changer le nom du CV](Changer-le-nom-du-CV)
+   * [Changer le pdf du CV](Changer-le-pdf-du-CV)
 
 * Prise en main de Jekkyl :
    * [Modifier Votre Site Jekyll sur votre ordinateur](https://makerspace-amiens.fr/template-project/premiers-pas/modifier_mon_site_avance.html)
