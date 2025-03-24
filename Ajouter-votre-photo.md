@@ -11,4 +11,12 @@
 
 Vous pouvez appliquer un style particulier à votre image en [modifiant](Modifier-un-fichier) la classe _hero_image_ du fichier [css](https://developer.mozilla.org/fr/docs/Web/CSS) [assets/css/app.scss](../tree/main/assets/css/app.scss). 
 
-Vous trouverez des exemples de style à appliquer [ici](https://www.w3schools.com/css/css3_images.asp).
+Par exemple, pour appliquer un cercle autour de votre photo, vous pouvez ajouter ces informations :
+
+```CSS
+.hero_image{
+    border-radius: 100%;
+    border: solid white 20px;
+}
+```
+Vous trouverez d'autres exemples de style à appliquer [ici](https://www.w3schools.com/css/css3_images.asp).
